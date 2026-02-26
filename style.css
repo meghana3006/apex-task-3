@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background-color: #e6f2f2;   /* soft light teal background */
+    color: #2c3e50;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    text-align: center;
+    padding: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    background-color: #0f4c5c;   /* deep teal */
+    color: white;
+}
+
+/* ===== SECTIONS ===== */
+
+section {
+    width: 85%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== HEADINGS ===== */
+
+h2 {
+    margin-bottom: 15px;
+    color: #0f4c5c;
+}
+
+/* ===== BUTTONS ===== */
+
+button {
+    padding: 8px 16px;
+    margin: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1b9aaa;   /* fresh teal */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #147a85;
+}
+
+/* Quiz Answer Buttons */
+#answers button {
+    display: block;
+    width: 75%;
+    margin: 10px auto;
+}
+
+/* ===== CAROUSEL ===== */
+
+.carousel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.carousel img {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* ===== JOKE TEXT ===== */
+
+#joke {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+    section {
+        width: 92%;
+    }
+
+    .carousel img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel {
+        flex-direction: column;
+    }
+
+    .carousel img {
+        height: 200px;
+    }
+
+    button {
+        width: 90%;
+    }
+}
